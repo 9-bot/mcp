@@ -9,6 +9,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="License: MIT"></a>
   <a href="https://registry.modelcontextprotocol.io/?q=br.com.9bot%2Fmcp"><img src="https://img.shields.io/badge/MCP%20Registry-br.com.9bot%2Fmcp-blue" alt="MCP Registry: br.com.9bot/mcp"></a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-9-bot-mcp-1c839ac9"><img src="https://mcp-index.tensorblock.co/v1/servers/github-9-bot-mcp-1c839ac9/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 Install it in Claude, ChatGPT, Gemini, Copilot, Cursor, VS Code, or LM Studio, and operate the WhatsApp groups, announcement groups, and channels connected to your 9bot account by talking to the AI.
